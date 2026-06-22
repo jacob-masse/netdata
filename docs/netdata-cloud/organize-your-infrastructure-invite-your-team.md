@@ -73,3 +73,10 @@ All nodes automatically appear in the "All nodes" Room. Each Room has independen
 
 1. Click the ⚙️ next to the Room name
 2. Manage room access, node grouping, dashboard settings, and monitoring configurations
+
+### Delete a Room
+
+Deleting a Room removes it from your Space. Only **Admins** and **Managers** can delete a Room — see [Role-Based Access Control](/docs/netdata-cloud/authentication-and-authorization/role-based-access-model.md) for the full permissions matrix.
+
+1. Click the ⚙️ next to the Room name to open the Room's settings
+2. Select the option to delete the Room
